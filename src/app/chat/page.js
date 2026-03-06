@@ -134,8 +134,8 @@ export default function ChatPage() {
 
         <div style={{ marginBottom: '24px' }}>
           <h1 style={{ fontSize: isMobile ? '20px' : '26px', fontWeight: '800', margin: 0 }}>
-            <span style={{ color: '#111827' }}>Pesan </span>
-            <span style={{ color: '#52B788' }}>Konsultasi</span>
+            <span style={{ color: '#111827' }}>Health </span>
+            <span style={{ color: '#52B788' }}>Chat</span>
           </h1>
           <p style={{ fontSize: '13px', color: '#6B7280', marginTop: '4px' }}>
             Berkomunikasi langsung dengan dokter pilihan anda
