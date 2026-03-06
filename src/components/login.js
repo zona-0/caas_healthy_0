@@ -8,11 +8,11 @@ export default function Login({ onClose, onLogin }) {
 
   function handleSubmit() {
     if (!form.email || !form.password) {
-      setError('Email dan kata sandi wajib diisi.')
+      setError('isi email dan password')
       return
     }
     if (tab === 'daftar' && !form.name) {
-      setError('Nama lengkap wajib diisi.')
+      setError('isi nama lengkap')
       return
     }
     setError('')

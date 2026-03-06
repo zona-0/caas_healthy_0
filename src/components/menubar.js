@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import useWindowSize from '@/hooks/responsive'
+import Responsive from '@/hooks/responsive'
 import { LogOut, UserCircle, ChevronRight } from 'lucide-react'
 
 const menuItems = [
@@ -70,7 +70,7 @@ const icons = {
 
 export default function menubar({ user, isOpen, setIsOpen, onLoginClick, onLogout }) {
   const pathname = usePathname()
-  const { width } = useWindowSize()
+  const { width } = Responsive()
 
   const isMobile = width < 768
   const isDesktop = width >= 1024

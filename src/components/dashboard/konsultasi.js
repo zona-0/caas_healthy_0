@@ -1,7 +1,7 @@
 const konsultasiData = [
   {
     id: '1',
-    doctor: 'Dr. Alex, S.T',
+    doctor: 'Dr. A, S.T',
     specialty: 'Kardiologi',
     date: 'Besok',
     time: '10:00WIB',
@@ -9,7 +9,7 @@ const konsultasiData = [
   },
   {
     id: '2',
-    doctor: 'Dr. Budi, S.T',
+    doctor: 'Dr. B, S.T',
     specialty: 'Penyakit Dalam',
     date: '4 Maret',
     time: '15:00WIB',

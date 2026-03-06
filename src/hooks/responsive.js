@@ -1,9 +1,10 @@
 'use client'
+
 import { useState, useEffect } from 'react'
 
-export default function responsive() {
+export default function Responsive() {
   const [windowSize, setWindowSize] = useState({
-    width: 1200, // default 
+    width: 1200, 
   })
 
   useEffect(() => {

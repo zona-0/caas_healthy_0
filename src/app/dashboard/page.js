@@ -1,4 +1,5 @@
 'use client'
+
 import { useState, useEffect } from 'react'
 import Sidebar from '@/components/menubar'
 import StatCard from '@/components/dashboard/statCard'

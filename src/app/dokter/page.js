@@ -7,16 +7,16 @@ import useWindowSize from '@/hooks/responsive'
 import { Search } from 'lucide-react'
 
 const dataDokter = [
-  { id: 1, nama: 'Dr. Alex', spesialis: 'Spesialis penyakit dalam', tersedia: true },
-  { id: 2, nama: 'Dr. Budi', spesialis: 'Spesialis penyakit dalam', tersedia: true },
-  { id: 3, nama: 'Dr. Citra', spesialis: 'Spesialis anak', tersedia: true },
-  { id: 4, nama: 'Dr. Denny', spesialis: 'Spesialis neurologi', tersedia: true },
-  { id: 5, nama: 'Dr. Eva', spesialis: 'Spesialis kandungan', tersedia: true },
-  { id: 6, nama: 'Dr. Fajar', spesialis: 'Spesialis bedah', tersedia: true },
-  { id: 7, nama: 'Dr. Gita', spesialis: 'Spesialis kulit', tersedia: true },
-  { id: 8, nama: 'Dr. Hendra', spesialis: 'Spesialis jantung', tersedia: false },
-  { id: 9, nama: 'Dr. Indah', spesialis: 'Spesialis mata', tersedia: true },
-  { id: 10, nama: 'Dr. Joko', spesialis: 'Spesialis THT', tersedia: true },
+  { id: 1, nama: 'Dr. A', spesialis: 'Spesialis penyakit dalam', tersedia: true },
+  { id: 2, nama: 'Dr. B', spesialis: 'Spesialis penyakit dalam', tersedia: true },
+  { id: 3, nama: 'Dr. C', spesialis: 'Spesialis anak', tersedia: true },
+  { id: 4, nama: 'Dr. D', spesialis: 'Spesialis neurologi', tersedia: true },
+  { id: 5, nama: 'Dr. E', spesialis: 'Spesialis kandungan', tersedia: true },
+  { id: 6, nama: 'Dr. F', spesialis: 'Spesialis bedah', tersedia: true },
+  { id: 7, nama: 'Dr. G', spesialis: 'Spesialis kulit', tersedia: true },
+  { id: 8, nama: 'Dr. H', spesialis: 'Spesialis jantung', tersedia: false },
+  { id: 9, nama: 'Dr. I', spesialis: 'Spesialis mata', tersedia: true },
+  { id: 10, nama: 'Dr. J', spesialis: 'Spesialis THT', tersedia: true },
 ]
 
 export default function DokterPage() {
@@ -56,7 +56,7 @@ export default function DokterPage() {
         minHeight: '100vh',
       }}>
 
-        {/* Header */}
+
         <div style={{ marginBottom: '20px' }}>
           <h1 style={{ fontSize: isMobile ? '20px' : '26px', fontWeight: '800', margin: 0 }}>
             <span style={{ color: '#111827' }}>Daftar </span>
@@ -67,7 +67,6 @@ export default function DokterPage() {
           </p>
         </div>
 
-        {/* Search */}
         <div style={{ position: 'relative', marginBottom: '24px' }}>
           <Search
             size={16} color="#9CA3AF"
@@ -88,7 +87,6 @@ export default function DokterPage() {
           />
         </div>
 
-        {/* Grid Dokter */}
         <div style={{
           display: 'grid',
           gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr',
@@ -136,7 +134,6 @@ function DokterCard({ dokter, onBooking }) {
       alignItems: 'center',
       gap: '14px',
     }}>
-      {/* Avatar */}
       <div style={{
         width: '46px', height: '46px', borderRadius: '14px',
         backgroundColor: '#2D6A4F', color: 'white', flexShrink: 0,
@@ -146,7 +143,6 @@ function DokterCard({ dokter, onBooking }) {
         {dokter.nama.split(' ')[1].charAt(0)}
       </div>
 
-      {/* Info */}
       <div style={{ flex: 1, minWidth: 0 }}>
         <p style={{ fontSize: '14px', fontWeight: '700', color: '#111827', margin: 0 }}>
           {dokter.nama}
@@ -156,12 +152,10 @@ function DokterCard({ dokter, onBooking }) {
         </p>
       </div>
 
-      {/* Kanan: badge + tombol */}
       <div style={{
         display: 'flex', flexDirection: 'column',
         alignItems: 'flex-end', gap: '6px', flexShrink: 0,
       }}>
-        {/* Badge tersedia */}
         <span style={{
           fontSize: '11px', fontWeight: '600',
           color: dokter.tersedia ? '#2D6A4F' : '#EF4444',
@@ -170,7 +164,6 @@ function DokterCard({ dokter, onBooking }) {
           {dokter.tersedia ? '✓ Tersedia' : '✕ Tidak tersedia'}
         </span>
 
-        {/* Tombol Booking */}
         <button
           onClick={dokter.tersedia ? onBooking : undefined}
           style={{

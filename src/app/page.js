@@ -8,10 +8,10 @@ import Halodek from '@/components/dashboard/konsultasi'
 import RiwayatTerakhir from '@/components/dashboard/riwayat'
 import ActivityChart from '@/components/dashboard/chartActivity'
 import Login from '@/components/login'
-import useWindowSize from '@/hooks/responsive'
+import Responsive from '@/hooks/responsive'
 
 export default function DashboardPage() {
-  const { width } = useWindowSize()
+  const { width } = Responsive()
   const isMobile = width < 768
   const isTablet = width < 1024
   const isDesktop = width >= 1024

@@ -1,7 +1,7 @@
 const riwayatData = [
-  { doctor: 'Dr. Alex', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
-  { doctor: 'Dr. Badut', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
-  { doctor: 'Dr. Capung', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
+  { doctor: 'Dr. A', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
+  { doctor: 'Dr. B', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
+  { doctor: 'Dr. C', specialty: 'Penyakit Dalam', date: '1 Maret 2026', diagnosis: 'GERD Ringan' },
 ]
 
 export default function riwayat({ isMobile }) {
